@@ -2,6 +2,7 @@ brickman (0.11.1) trixie; urgency=medium
 
   * File browser: go up to an existing directory when the one shown was moved
     or deleted, and do not stay in the loading state after an error.
+  * Bluetooth: do not release a removed adapter twice.
 
  -- Project516 <138796702+Project516@users.noreply.github.com>  Tue, 22 Dec 2026 01:49:01 -0000
 
