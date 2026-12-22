@@ -1,3 +1,10 @@
+brickman (0.11.2) trixie; urgency=medium
+
+  * Start before the network is up.
+  * Tell systemd when the menu is on the screen.
+
+ -- Project516 <138796702+Project516@users.noreply.github.com>  Tue, 22 Dec 2026 19:30:00 +0000
+
 brickman (0.11.1) trixie; urgency=medium
 
   * File browser: go up to an existing directory when the one shown was moved

@@ -1,5 +1,5 @@
 cmake_minimum_required (VERSION 3.10)
-project ("brickman" LANGUAGES C VERSION 0.11.1)
+project ("brickman" LANGUAGES C VERSION 0.11.2)
 
 option (BRICKMAN_TEST "Build the desktop test version.")
 
@@ -115,6 +115,7 @@ set (DEPS_MODULES
     gio-2.0
     gio-unix-2.0
     gudev-1.0
+    libsystemd
 )
 
 # see if we have a local copy of ev3devkit-0.5 that was exported by cmake
