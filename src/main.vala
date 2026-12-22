@@ -31,6 +31,7 @@ namespace BrickManager {
 
     // The global_manager is shared by all of the controller objects
     GlobalManager global_manager;
+    BatteryMonitor battery_monitor;
 
      public static int main (string[] args) {
         try {
@@ -114,6 +115,7 @@ namespace BrickManager {
                     }
                 });
                 home_window.show ();
+                battery_monitor = new BatteryMonitor ();
                 global_manager.set_leds (LedState.NORMAL);
             });
 
