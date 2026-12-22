@@ -31,6 +31,7 @@ namespace BrickManager {
 
     // The global_manager is shared by all of the controller objects
     GlobalManager global_manager;
+    BatteryMonitor battery_monitor;
 
     [CCode (cname = "sd_notify", cheader_filename = "systemd/sd-daemon.h")]
     extern int sd_notify (int unset_environment, string state);
@@ -117,6 +118,7 @@ namespace BrickManager {
                     }
                 });
                 home_window.show ();
+                battery_monitor = new BatteryMonitor ();
                 global_manager.set_leds (LedState.NORMAL);
 
                 // Services ordered after brickman wait for this, so that they do not

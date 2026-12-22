@@ -1,5 +1,5 @@
 cmake_minimum_required (VERSION 3.10)
-project ("brickman" LANGUAGES C VERSION 0.11.2)
+project ("brickman" LANGUAGES C VERSION 0.11.3)
 
 option (BRICKMAN_TEST "Build the desktop test version.")
 
@@ -45,6 +45,7 @@ else (BRICKMAN_TEST)
         lib/connman/Technology.vala
         src/controller/AboutController.vala
         src/controller/BatteryController.vala
+        src/controller/BatteryMonitor.vala
         src/controller/BluetoothController.vala
         src/controller/DeviceBrowserController.vala
         src/controller/FileBrowserController.vala
