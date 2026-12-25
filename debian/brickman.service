@@ -5,8 +5,13 @@ Wants=systemd-logind.service
 After=systemd-logind.service getty@tty1.service
 
 [Service]
-Type=simple
+# Ready when the menu is on the screen.
+Type=notify
+TimeoutStartSec=3min
 ExecStart=/usr/sbin/brickman
+# The file browser starts programs with sudo --login. Without this, sudo waits
+# for a user service manager, which takes about a minute to start on an EV3.
+Environment=XDG_SESSION_CLASS=background-light
 StandardInput=tty
 TTYPath=/dev/tty1
 StandardOutput=journal

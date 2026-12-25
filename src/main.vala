@@ -33,6 +33,9 @@ namespace BrickManager {
     GlobalManager global_manager;
     BatteryMonitor battery_monitor;
 
+    [CCode (cname = "sd_notify", cheader_filename = "systemd/sd-daemon.h")]
+    extern int sd_notify (int unset_environment, string state);
+
      public static int main (string[] args) {
         try {
             var app = new ConsoleApp ();
@@ -117,6 +120,16 @@ namespace BrickManager {
                 home_window.show ();
                 battery_monitor = new BatteryMonitor ();
                 global_manager.set_leds (LedState.NORMAL);
+
+                // Services ordered after brickman wait for this, so that they do not
+                // slow down the menu. The screen is drawn from a timer.
+                Timeout.add (50, () => {
+                    if (Screen.get_active_screen ().dirty) {
+                        return Source.CONTINUE;
+                    }
+                    sd_notify (0, "READY=1");
+                    return Source.REMOVE;
+                });
             });
 
             // FIXME: Need to hook into input events here to get long back press

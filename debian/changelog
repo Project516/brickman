@@ -1,4 +1,13 @@
-brickman (0.11.1) UNRELEASED; urgency=medium
+brickman (0.11.3+ev3dev1) trixie; urgency=medium
+
+  * Update to the current upstream version.
+  * Start before the network is up.
+  * Tell systemd when the menu is on the screen.
+  * Show the battery warnings of brickd.
+
+ -- Project516 <138796702+Project516@users.noreply.github.com>  Fri, 25 Dec 2026 19:33:50 +0000
+
+brickman (0.11.1) trixie; urgency=medium
 
   [ Project516 ]
   * Fix build with current CMake and Vala.
