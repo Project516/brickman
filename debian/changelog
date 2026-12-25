@@ -1,27 +1,35 @@
-brickman (0.11.3) trixie; urgency=medium
+brickman (0.11.3+ev3dev1) trixie; urgency=medium
 
-  * Show the battery warnings of brickd.
-
- -- Project516 <138796702+Project516@users.noreply.github.com>  Tue, 22 Dec 2026 22:40:00 +0000
-
-brickman (0.11.2) trixie; urgency=medium
-
+  * Update to the current upstream version.
   * Start before the network is up.
   * Tell systemd when the menu is on the screen.
+  * Show the battery warnings of brickd.
 
- -- Project516 <138796702+Project516@users.noreply.github.com>  Tue, 22 Dec 2026 19:30:00 +0000
+ -- Project516 <138796702+Project516@users.noreply.github.com>  Fri, 25 Dec 2026 19:33:50 +0000
 
 brickman (0.11.1) trixie; urgency=medium
 
-  * File browser: go up to an existing directory when the one shown was moved
-    or deleted, and do not stay in the loading state after an error.
+  [ Project516 ]
+  * Fix build with current CMake and Vala.
+  * Fix a crash when adding a DNS address.
   * Bluetooth: do not release a removed adapter twice.
-  * Network connections: fix a crash or freeze when adding a DNS address.
+  * File browser: recover when the current directory is gone.
 
- -- Project516 <138796702+Project516@users.noreply.github.com>  Tue, 22 Dec 2026 01:49:01 -0000
+  [ David Lechner ]
+  * File browser: do not show an error when a directory is deleted while it is
+    being opened.
+  * File browser: do not list files from the previous directory when another
+    one is opened before it has finished loading.
+  * Bluetooth: forget adapters and connections when bluetoothd stops.
+  * Target Debian trixie: debhelper compat 13, Standards-Version 4.7.2.
+
+ -- David Lechner <david@lechnology.com>  Fri, 25 Dec 2026 12:25:05 -0600
 
 brickman (0.11.0) bullseye; urgency=medium
 
+  * Fix compile error due to vala dbus bindings change
+  * debian: libev3devkit-dev (>= 0.6.0)
+  * debian: update debhelper version
   * lib/connman/Service: add new mDNS properties
   * BluetoothController: fix critical message due to missing sysfs attribute
   * Fix all of the DBusError warnings
@@ -35,7 +43,7 @@ brickman (0.11.0) bullseye; urgency=medium
   * openroberta: don't switch consoles
   * openroberta: restore LEDs to normal after run
 
- -- David Lechner <david@lechnology.com>  Tue, 14 Jul 2020 16:37:31 -0500
+ -- David Lechner <david@lechnology.com>  Tue, 14 Jul 2020 19:28:58 -0500
 
 brickman (0.10.0) testing; urgency=medium
 
