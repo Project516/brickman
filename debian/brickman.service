@@ -6,7 +6,9 @@ After=systemd-logind.service
 Before=getty@tty1.service
 
 [Service]
-Type=simple
+# Ready when the menu is on the screen.
+Type=notify
+TimeoutStartSec=3min
 ExecStart=/usr/sbin/brickman
 StandardInput=tty
 TTYPath=/dev/tty1
