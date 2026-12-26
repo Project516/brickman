@@ -45,6 +45,7 @@ else (BRICKMAN_TEST)
         lib/connman/Technology.vala
         src/controller/AboutController.vala
         src/controller/BatteryController.vala
+        src/controller/BatteryMonitor.vala
         src/controller/BluetoothController.vala
         src/controller/DeviceBrowserController.vala
         src/controller/FileBrowserController.vala
