@@ -1,3 +1,9 @@
+brickman (0.11.3+ev3dev2) trixie; urgency=medium
+
+  * Order the service in the same way as upstream.
+
+ -- Project516 <138796702+Project516@users.noreply.github.com>  Sat, 26 Dec 2026 18:40:23 +0000
+
 brickman (0.11.3+ev3dev1) trixie; urgency=medium
 
   * Update to the current upstream version.
